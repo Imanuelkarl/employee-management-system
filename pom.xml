@@ -12,10 +12,6 @@
     <version>1.0.0</version>
     <packaging>pom</packaging>
 
-    <modules>
-        <module>commons</module>
-    </modules>
-
     <name>Employee Management System</name>
     <description>Microservice architecture with shared commons module</description>
 
